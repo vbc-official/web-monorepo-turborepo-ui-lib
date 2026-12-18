@@ -1,0 +1,17 @@
+{
+  "name": "web-monorepo-turborepo-ui-lib",
+  "displayName": "Shared UI Component Library in a Turborepo or pnpm Monorepo (Thư viện UI Component Dùng chung trong Turborepo hoặc pnpm Monorepo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-monorepo-turborepo-ui-lib",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Shared UI Component Library in a Turborepo or pnpm Monorepo | Thư viện UI Component Dùng chung trong Turborepo hoặc pnpm Monorepo - Tổ chức package UI dùng chung trong monorepo pnpm +",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-monorepo-turborepo-ui-lib (Thư viện UI Component Dùng chung trong Turborepo hoặc pnpm Monorepo) to my current task",
+    "Validate inputs and checklist for web-monorepo-turborepo-ui-lib"
+  ]
+}
